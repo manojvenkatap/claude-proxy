@@ -4,8 +4,9 @@
     "description": "Netlify server function to proxy Claude API requests from Figma plugin",
     "main": "netlify/functions/claude-proxy.js",
     "scripts": {
-        "build": "echo 'No build step required'",
-        "dev": "netlify dev"
+        "build": "echo 'No build required'",
+        "dev": "netlify dev",
+        "start": "echo 'Serverless function'"
     },
     "dependencies": {
         "node-fetch": "^2.6.7"
